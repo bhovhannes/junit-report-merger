@@ -23,7 +23,7 @@
   "dependencies": {
     "commander": "~15.1.0",
     "tinyglobby": "^0.2.15",
-    "xmlbuilder2": "4.0.3"
+    "xmlbuilder2": "5.1.1"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
